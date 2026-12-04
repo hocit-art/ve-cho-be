@@ -1,0 +1,568 @@
+{
+ "version": 5,
+ "title": "Cập nhật 1: thêm 12 bài (mắt, tay, thời trang, ảnh bìa, tương tác)",
+ "chapters": [],
+ "lessons": [
+  {
+   "id": "b43",
+   "chapter": "c6",
+   "title": "Vẽ ngôi sao và ánh lấp lánh",
+   "level": "Cơ bản",
+   "minutes": 10,
+   "goal": "Vẽ ngôi sao năm cánh đều và thêm ánh lấp lánh để làm tranh rực rỡ.",
+   "steps": [
+    {
+     "t": "Vẽ một ngôi sao năm cánh bằng cách nối đỉnh nhọn với các đỉnh lõm đều nhau.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M100.0 44.0L114.1 80.6L153.3 82.7L122.8 107.4L132.9 145.3L100.0 124.0L67.1 145.3L77.2 107.4L46.7 82.7L85.9 80.6Z\"/></svg>"
+    },
+    {
+     "t": "Thêm vài ngôi sao nhỏ bốn cánh xung quanh để tạo cảm giác lấp lánh.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100.0 44.0L114.1 80.6L153.3 82.7L122.8 107.4L132.9 145.3L100.0 124.0L67.1 145.3L77.2 107.4L46.7 82.7L85.9 80.6Z\"/><path class=\"n\" d=\"M40.0 26.0L43.5 36.5L54.0 40.0L43.5 43.5L40.0 54.0L36.5 43.5L26.0 40.0L36.5 36.5Z\"/><path class=\"n\" d=\"M160.0 138.0L162.8 147.2L172.0 150.0L162.8 152.8L160.0 162.0L157.2 152.8L148.0 150.0L157.2 147.2Z\"/></svg>"
+    },
+    {
+     "t": "Thêm các tia sáng ngắn ở 4 phía của ngôi sao lớn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100.0 44.0L114.1 80.6L153.3 82.7L122.8 107.4L132.9 145.3L100.0 124.0L67.1 145.3L77.2 107.4L46.7 82.7L85.9 80.6Z\"/><path class=\"o\" d=\"M40.0 26.0L43.5 36.5L54.0 40.0L43.5 43.5L40.0 54.0L36.5 43.5L26.0 40.0L36.5 36.5Z\"/><path class=\"o\" d=\"M160.0 138.0L162.8 147.2L172.0 150.0L162.8 152.8L160.0 162.0L157.2 152.8L148.0 150.0L157.2 147.2Z\"/><path class=\"n\" d=\"M100 20V30M100 170V180M20 100H30M170 100H180\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Sao lấp lánh dùng 4 cánh, sao đầy đặn dùng 5 cánh.",
+    "Đặt sao lớn một nơi, các sao nhỏ rải rác ở xung quanh."
+   ],
+   "mistakes": [
+    "Các cánh sao không đều nhau.",
+    "Quá nhiều sao nên tranh rối."
+   ],
+   "homework": "Vẽ bầu trời đêm có một ngôi sao chính và 6 ngôi sao nhỏ.",
+   "challenge": ""
+  },
+  {
+   "id": "b44",
+   "chapter": "c4",
+   "title": "Vẽ cầu vồng",
+   "level": "Cơ bản",
+   "minutes": 10,
+   "goal": "Vẽ cầu vồng nhiều lớp bằng các cung tròn đồng tâm, đúng thứ tự màu.",
+   "steps": [
+    {
+     "t": "Vẽ cung ngoài cùng là cung lớn nhất. Màu đỏ nằm ở ngoài cùng.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M20 150A80 80 0 0 1 180 150\"/></svg>"
+    },
+    {
+     "t": "Vẽ các cung nhỏ dần vào trong, mỗi cung là một màu: đỏ, cam, vàng, lục, lam, chàm, tím.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M20 150A80 80 0 0 1 180 150\"/><path class=\"n\" d=\"M32 150A68 68 0 0 1 168 150M44 150A56 56 0 0 1 156 150\"/></svg>"
+    },
+    {
+     "t": "Thêm mây ở hai chân cầu vồng để che chỗ bắt đầu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M20 150A80 80 0 0 1 180 150\"/><path class=\"o\" d=\"M32 150A68 68 0 0 1 168 150M44 150A56 56 0 0 1 156 150\"/><path class=\"n\" d=\"M56 150A44 44 0 0 1 144 150M68 150A32 32 0 0 1 132 150M10 160Q40 150 70 160\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Cầu vồng luôn đối diện mặt trời nên nhớ đặt mặt trời ở phía sau lưng người xem.",
+    "Tô nhạt hơn sẽ giống cầu vồng thật."
+   ],
+   "mistakes": [
+    "Sai thứ tự màu.",
+    "Các cung không đồng tâm nên cầu vồng bị méo."
+   ],
+   "homework": "Vẽ một phong cảnh có cầu vồng sau cơn mưa.",
+   "challenge": ""
+  },
+  {
+   "id": "b45",
+   "chapter": "c5",
+   "title": "Mắt nhắm và mắt nhìn sang bên",
+   "level": "Trung cấp",
+   "minutes": 20,
+   "goal": "Vẽ mắt nhắm cười, mắt liếc sang bên và mắt nhìn nghiêng ba phần tư.",
+   "steps": [
+    {
+     "t": "Mắt nhắm cười: chỉ cần một đường cong như cái bát và vài nét lông mi hướng xuống.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M30 50Q60 72 90 50M110 50Q140 72 170 50M36 56L30 66M60 66L60 76M84 56L90 66\"/></svg>"
+    },
+    {
+     "t": "Mắt liếc sang bên: vẽ khung hạnh nhân như bình thường.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q60 72 90 50M110 50Q140 72 170 50M36 56L30 66M60 66L60 76M84 56L90 66\"/><path class=\"n\" d=\"M30 120Q70 90 110 120Q70 150 30 120Z\"/></svg>"
+    },
+    {
+     "t": "Dịch mống mắt về một phía và để mi trên che bớt một phần.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q60 72 90 50M110 50Q140 72 170 50M36 56L30 66M60 66L60 76M84 56L90 66\"/><path class=\"o\" d=\"M30 120Q70 90 110 120Q70 150 30 120Z\"/><circle class=\"n\" cx=\"92\" cy=\"120\" r=\"15\"/><circle class=\"n\" cx=\"96\" cy=\"120\" r=\"6\"/></svg>"
+    },
+    {
+     "t": "Làm đậm mi trên và thêm lông mi ở đuôi mắt.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q60 72 90 50M110 50Q140 72 170 50M36 56L30 66M60 66L60 76M84 56L90 66\"/><path class=\"o\" d=\"M30 120Q70 90 110 120Q70 150 30 120Z\"/><circle class=\"o\" cx=\"92\" cy=\"120\" r=\"15\"/><circle class=\"o\" cx=\"96\" cy=\"120\" r=\"6\"/><path class=\"n s6\" d=\"M30 120Q70 90 110 120\"/><path class=\"n\" d=\"M30 120L22 112M110 120L118 112\"/></svg>"
+    },
+    {
+     "t": "Mắt nhìn ba phần tư: mắt phía xa nhỏ và hẹp hơn, mống mắt bị che nhiều hơn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q60 72 90 50M110 50Q140 72 170 50M36 56L30 66M60 66L60 76M84 56L90 66\"/><path class=\"o\" d=\"M30 120Q70 90 110 120Q70 150 30 120Z\"/><circle class=\"o\" cx=\"92\" cy=\"120\" r=\"15\"/><circle class=\"o\" cx=\"96\" cy=\"120\" r=\"6\"/><path class=\"o s6\" d=\"M30 120Q70 90 110 120\"/><path class=\"o\" d=\"M30 120L22 112M110 120L118 112\"/><path class=\"n\" d=\"M130 125Q148 108 168 125Q148 142 130 125Z\"/><circle class=\"n\" cx=\"160\" cy=\"125\" r=\"8\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Hướng nhìn nằm ở mống mắt, nên dịch mống mắt là đổi cả ánh nhìn.",
+    "Mắt nhắm cười rất tiện để thể hiện niềm vui chỉ bằng một nét."
+   ],
+   "mistakes": [
+    "Mống mắt dịch ra ngoài khung mắt.",
+    "Mắt nhắm vẽ thành đường thẳng nên trông ngủ gật thay vì cười."
+   ],
+   "homework": "Vẽ nhân vật gốc của bé nhìn trái, nhìn phải, nhìn lên và nhắm mắt cười.",
+   "challenge": ""
+  },
+  {
+   "id": "b46",
+   "chapter": "c5",
+   "title": "Miệng khi nói và cười",
+   "level": "Cơ bản",
+   "minutes": 15,
+   "goal": "Vẽ bốn hình miệng cơ bản để nhân vật nói và biểu cảm tự nhiên.",
+   "steps": [
+    {
+     "t": "Miệng cười: một đường cong nhẹ, hai đầu hơi nhếch lên.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M30 50Q50 65 70 50\"/><text class=\"t\" x=\"28\" y=\"84\">cười</text></svg>"
+    },
+    {
+     "t": "Miệng mở to: hình nửa bầu dục, phần trên phẳng, phần dưới tròn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q50 65 70 50\"/><text class=\"t\" x=\"28\" y=\"84\">cười</text><path class=\"n\" d=\"M125 40H175Q150 78 125 40Z\"/><text class=\"t\" x=\"132\" y=\"94\">mở to (a)</text></svg>"
+    },
+    {
+     "t": "Miệng tròn như chữ ô: hình elip đứng, dùng khi ngạc nhiên hoặc hát.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q50 65 70 50\"/><text class=\"t\" x=\"28\" y=\"84\">cười</text><path class=\"o\" d=\"M125 40H175Q150 78 125 40Z\"/><text class=\"t\" x=\"132\" y=\"94\">mở to (a)</text><ellipse class=\"n\" cx=\"50\" cy=\"140\" rx=\"10\" ry=\"13\"/><text class=\"t\" x=\"28\" y=\"174\">tròn (ô)</text></svg>"
+    },
+    {
+     "t": "Miệng dẹt như chữ i, e: hình hạnh nhân nằm ngang.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q50 65 70 50\"/><text class=\"t\" x=\"28\" y=\"84\">cười</text><path class=\"o\" d=\"M125 40H175Q150 78 125 40Z\"/><text class=\"t\" x=\"132\" y=\"94\">mở to (a)</text><ellipse class=\"o\" cx=\"50\" cy=\"140\" rx=\"10\" ry=\"13\"/><text class=\"t\" x=\"28\" y=\"174\">tròn (ô)</text><path class=\"n\" d=\"M128 140Q150 150 172 140Q150 132 128 140Z\"/><text class=\"t\" x=\"130\" y=\"174\">dẹt (i, e)</text></svg>"
+    },
+    {
+     "t": "Thêm hàm răng trên (một đường thẳng) và lưỡi (một cung cong) cho miệng mở.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M30 50Q50 65 70 50\"/><text class=\"t\" x=\"28\" y=\"84\">cười</text><path class=\"o\" d=\"M125 40H175Q150 78 125 40Z\"/><text class=\"t\" x=\"132\" y=\"94\">mở to (a)</text><ellipse class=\"o\" cx=\"50\" cy=\"140\" rx=\"10\" ry=\"13\"/><text class=\"t\" x=\"28\" y=\"174\">tròn (ô)</text><path class=\"o\" d=\"M128 140Q150 150 172 140Q150 132 128 140Z\"/><text class=\"t\" x=\"130\" y=\"174\">dẹt (i, e)</text><path class=\"n\" d=\"M125 40H175M138 58Q150 50 162 58\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Anime thường vẽ miệng rất nhỏ khi nói bình thường và to khi hét.",
+    "Miệng bắt đầu từ khóe, nên hãy chọn khóe miệng trước."
+   ],
+   "mistakes": [
+    "Miệng quá to so với mặt.",
+    "Hàm răng vẽ từng chiếc nên rối. Chỉ cần một đường."
+   ],
+   "homework": "Vẽ một nhân vật nói 4 câu khác nhau, mỗi câu một hình miệng.",
+   "challenge": ""
+  },
+  {
+   "id": "b47",
+   "chapter": "c2",
+   "title": "Cánh tay và khuỷu tay gập",
+   "level": "Trung cấp",
+   "minutes": 20,
+   "goal": "Vẽ cánh tay gập tự nhiên bằng xương, khớp và hai khối cơ.",
+   "steps": [
+    {
+     "t": "Vẽ ba đoạn: vai, khuỷu tay, cổ tay, nối bằng hai đường thẳng. Đó là xương cánh tay.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M50 50L100 100L150 60\"/></svg>"
+    },
+    {
+     "t": "Đánh dấu ba khớp bằng ba vòng tròn nhỏ. Tay chỉ gập được ở khuỷu tay.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M50 50L100 100L150 60\"/><circle class=\"n\" cx=\"50\" cy=\"50\" r=\"5\"/><circle class=\"n\" cx=\"100\" cy=\"100\" r=\"5\"/><circle class=\"n\" cx=\"150\" cy=\"60\" r=\"5\"/></svg>"
+    },
+    {
+     "t": "Vẽ bắp tay trên là một khối hình thang: to ở vai và thon dần xuống khuỷu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M50 50L100 100L150 60\"/><circle class=\"o\" cx=\"50\" cy=\"50\" r=\"5\"/><circle class=\"o\" cx=\"100\" cy=\"100\" r=\"5\"/><circle class=\"o\" cx=\"150\" cy=\"60\" r=\"5\"/><path class=\"n\" d=\"M32 58L60 32L108 92L90 112Z\"/></svg>"
+    },
+    {
+     "t": "Vẽ cẳng tay thon dần về phía cổ tay, ngắn hơn bắp tay một chút.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M50 50L100 100L150 60\"/><circle class=\"o\" cx=\"50\" cy=\"50\" r=\"5\"/><circle class=\"o\" cx=\"100\" cy=\"100\" r=\"5\"/><circle class=\"o\" cx=\"150\" cy=\"60\" r=\"5\"/><path class=\"o\" d=\"M32 58L60 32L108 92L90 112Z\"/><path class=\"n\" d=\"M90 112L108 92L160 58L152 74Z\"/></svg>"
+    },
+    {
+     "t": "Thêm bàn tay hình khối ở cổ tay và vài nếp nhỏ ở chỗ gập khuỷu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M50 50L100 100L150 60\"/><circle class=\"o\" cx=\"50\" cy=\"50\" r=\"5\"/><circle class=\"o\" cx=\"100\" cy=\"100\" r=\"5\"/><circle class=\"o\" cx=\"150\" cy=\"60\" r=\"5\"/><path class=\"o\" d=\"M32 58L60 32L108 92L90 112Z\"/><path class=\"o\" d=\"M90 112L108 92L160 58L152 74Z\"/><rect class=\"n\" x=\"146\" y=\"36\" width=\"22\" height=\"28\" rx=\"6\" transform=\"rotate(30 157 50)\"/><path class=\"n\" d=\"M96 112Q104 106 108 98\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Chiều dài từ vai đến khuỷu gần bằng từ khuỷu đến cổ tay.",
+    "Khuỷu tay gập thì mặt trong có nếp da, mặt ngoài nhô ra."
+   ],
+   "mistakes": [
+    "Tay uốn cong như ống cao su mà không có khuỷu.",
+    "Cánh tay quá dài hoặc quá ngắn so với thân."
+   ],
+   "homework": "Vẽ tay ở 5 tư thế: duỗi thẳng, gập vuông, chống cằm, vẫy tay, đưa lên trên đầu.",
+   "challenge": ""
+  },
+  {
+   "id": "b48",
+   "chapter": "c2",
+   "title": "Cổ áo và tay áo",
+   "level": "Trung cấp",
+   "minutes": 20,
+   "goal": "Vẽ áo có cổ tròn, cổ sơ mi, tay phồng và hàng nút đúng cách.",
+   "steps": [
+    {
+     "t": "Vẽ phần thân áo là một hình chữ nhật có vai dốc. Cổ áo và tay áo sẽ vẽ lên đó.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M40 60L80 40H120L160 60V150H40Z\"/></svg>"
+    },
+    {
+     "t": "Cổ tròn: một đường cong như cái bát ở giữa vai.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 60L80 40H120L160 60V150H40Z\"/><path class=\"n\" d=\"M85 40Q100 62 115 40\"/></svg>"
+    },
+    {
+     "t": "Cổ sơ mi: hai miếng hình tam giác chồng lên nhau ở trước ngực.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 60L80 40H120L160 60V150H40Z\"/><path class=\"o\" d=\"M85 40Q100 62 115 40\"/><path class=\"n\" d=\"M85 40L100 62L92 72L78 52ZM115 40L100 62L108 72L122 52Z\"/></svg>"
+    },
+    {
+     "t": "Tay phồng: hình nửa tròn ở vai, thắt lại ở cuối tay.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 60L80 40H120L160 60V150H40Z\"/><path class=\"o\" d=\"M85 40Q100 62 115 40\"/><path class=\"o\" d=\"M85 40L100 62L92 72L78 52ZM115 40L100 62L108 72L122 52Z\"/><path class=\"n\" d=\"M40 60Q18 72 28 100Q40 108 50 96ZM160 60Q182 72 172 100Q160 108 150 96Z\"/></svg>"
+    },
+    {
+     "t": "Hàng nút nằm trên đường giữa thân áo, các nút cách đều nhau.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 60L80 40H120L160 60V150H40Z\"/><path class=\"o\" d=\"M85 40Q100 62 115 40\"/><path class=\"o\" d=\"M85 40L100 62L92 72L78 52ZM115 40L100 62L108 72L122 52Z\"/><path class=\"o\" d=\"M40 60Q18 72 28 100Q40 108 50 96ZM160 60Q182 72 172 100Q160 108 150 96Z\"/><path class=\"n\" d=\"M100 70V150\"/><circle class=\"n\" cx=\"106\" cy=\"92\" r=\"3\"/><circle class=\"n\" cx=\"106\" cy=\"112\" r=\"3\"/><circle class=\"n\" cx=\"106\" cy=\"132\" r=\"3\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Cổ áo ôm theo cổ nên nó cong theo đường cong của vai.",
+    "Nút áo nằm lệch một bên mép áo, không nằm đúng đường giữa."
+   ],
+   "mistakes": [
+    "Cổ áo dẹt như dán lên ngực.",
+    "Các nút không thẳng hàng."
+   ],
+   "homework": "Thiết kế 4 chiếc áo khác nhau cho nhân vật gốc bằng cách đổi cổ áo và tay áo.",
+   "challenge": ""
+  },
+  {
+   "id": "b49",
+   "chapter": "c2",
+   "title": "Phác thảo thời trang chín đầu",
+   "level": "Nâng cao",
+   "minutes": 30,
+   "goal": "Vẽ người mẫu thời trang cao chín đầu để thiết kế trang phục.",
+   "steps": [
+    {
+     "t": "Kẻ thước chia thành 9 phần bằng nhau. Phần trên cùng là đầu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M46 10V190\"/><path class=\"n\" d=\"M40 10 H52\"/><text class=\"t\" x=\"28\" y=\"13\">0</text><path class=\"n\" d=\"M40 30 H52\"/><text class=\"t\" x=\"28\" y=\"33\">1</text><path class=\"n\" d=\"M40 50 H52\"/><text class=\"t\" x=\"28\" y=\"53\">2</text><path class=\"n\" d=\"M40 70 H52\"/><text class=\"t\" x=\"28\" y=\"73\">3</text><path class=\"n\" d=\"M40 90 H52\"/><text class=\"t\" x=\"28\" y=\"93\">4</text><path class=\"n\" d=\"M40 110 H52\"/><text class=\"t\" x=\"28\" y=\"113\">5</text><path class=\"n\" d=\"M40 130 H52\"/><text class=\"t\" x=\"28\" y=\"133\">6</text><path class=\"n\" d=\"M40 150 H52\"/><text class=\"t\" x=\"28\" y=\"153\">7</text><path class=\"n\" d=\"M40 170 H52\"/><text class=\"t\" x=\"28\" y=\"173\">8</text><path class=\"n\" d=\"M40 190 H52\"/><text class=\"t\" x=\"28\" y=\"193\">9</text></svg>"
+    },
+    {
+     "t": "Đầu ở phần 1. Thân thon hơn người thường: vai rộng, eo nhỏ ở khoảng 3 đầu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M46 10V190\"/><path class=\"o\" d=\"M40 10 H52\"/><text class=\"t\" x=\"28\" y=\"13\">0</text><path class=\"o\" d=\"M40 30 H52\"/><text class=\"t\" x=\"28\" y=\"33\">1</text><path class=\"o\" d=\"M40 50 H52\"/><text class=\"t\" x=\"28\" y=\"53\">2</text><path class=\"o\" d=\"M40 70 H52\"/><text class=\"t\" x=\"28\" y=\"73\">3</text><path class=\"o\" d=\"M40 90 H52\"/><text class=\"t\" x=\"28\" y=\"93\">4</text><path class=\"o\" d=\"M40 110 H52\"/><text class=\"t\" x=\"28\" y=\"113\">5</text><path class=\"o\" d=\"M40 130 H52\"/><text class=\"t\" x=\"28\" y=\"133\">6</text><path class=\"o\" d=\"M40 150 H52\"/><text class=\"t\" x=\"28\" y=\"153\">7</text><path class=\"o\" d=\"M40 170 H52\"/><text class=\"t\" x=\"28\" y=\"173\">8</text><path class=\"o\" d=\"M40 190 H52\"/><text class=\"t\" x=\"28\" y=\"193\">9</text><ellipse class=\"n\" cx=\"100\" cy=\"20\" rx=\"8\" ry=\"10\"/><path class=\"n\" d=\"M84 36L116 36L110 80L114 100L86 100L90 80Z\"/></svg>"
+    },
+    {
+     "t": "Chân rất dài, chiếm gần nửa chiều cao, từ hông đến sàn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M46 10V190\"/><path class=\"o\" d=\"M40 10 H52\"/><text class=\"t\" x=\"28\" y=\"13\">0</text><path class=\"o\" d=\"M40 30 H52\"/><text class=\"t\" x=\"28\" y=\"33\">1</text><path class=\"o\" d=\"M40 50 H52\"/><text class=\"t\" x=\"28\" y=\"53\">2</text><path class=\"o\" d=\"M40 70 H52\"/><text class=\"t\" x=\"28\" y=\"73\">3</text><path class=\"o\" d=\"M40 90 H52\"/><text class=\"t\" x=\"28\" y=\"93\">4</text><path class=\"o\" d=\"M40 110 H52\"/><text class=\"t\" x=\"28\" y=\"113\">5</text><path class=\"o\" d=\"M40 130 H52\"/><text class=\"t\" x=\"28\" y=\"133\">6</text><path class=\"o\" d=\"M40 150 H52\"/><text class=\"t\" x=\"28\" y=\"153\">7</text><path class=\"o\" d=\"M40 170 H52\"/><text class=\"t\" x=\"28\" y=\"173\">8</text><path class=\"o\" d=\"M40 190 H52\"/><text class=\"t\" x=\"28\" y=\"193\">9</text><ellipse class=\"o\" cx=\"100\" cy=\"20\" rx=\"8\" ry=\"10\"/><path class=\"o\" d=\"M84 36L116 36L110 80L114 100L86 100L90 80Z\"/><path class=\"n\" d=\"M86 100L84 150L86 188M114 100L116 150L114 188M100 104V150\"/></svg>"
+    },
+    {
+     "t": "Vẽ trang phục lên trên người mẫu, ở đây là váy xòe từ eo.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M46 10V190\"/><path class=\"o\" d=\"M40 10 H52\"/><text class=\"t\" x=\"28\" y=\"13\">0</text><path class=\"o\" d=\"M40 30 H52\"/><text class=\"t\" x=\"28\" y=\"33\">1</text><path class=\"o\" d=\"M40 50 H52\"/><text class=\"t\" x=\"28\" y=\"53\">2</text><path class=\"o\" d=\"M40 70 H52\"/><text class=\"t\" x=\"28\" y=\"73\">3</text><path class=\"o\" d=\"M40 90 H52\"/><text class=\"t\" x=\"28\" y=\"93\">4</text><path class=\"o\" d=\"M40 110 H52\"/><text class=\"t\" x=\"28\" y=\"113\">5</text><path class=\"o\" d=\"M40 130 H52\"/><text class=\"t\" x=\"28\" y=\"133\">6</text><path class=\"o\" d=\"M40 150 H52\"/><text class=\"t\" x=\"28\" y=\"153\">7</text><path class=\"o\" d=\"M40 170 H52\"/><text class=\"t\" x=\"28\" y=\"173\">8</text><path class=\"o\" d=\"M40 190 H52\"/><text class=\"t\" x=\"28\" y=\"193\">9</text><ellipse class=\"o\" cx=\"100\" cy=\"20\" rx=\"8\" ry=\"10\"/><path class=\"o\" d=\"M84 36L116 36L110 80L114 100L86 100L90 80Z\"/><path class=\"o\" d=\"M86 100L84 150L86 188M114 100L116 150L114 188M100 104V150\"/><path class=\"n\" d=\"M90 80L66 140H134L110 80Z\"/></svg>"
+    },
+    {
+     "t": "Thêm phụ kiện: túi xách, giày, trang sức.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M46 10V190\"/><path class=\"o\" d=\"M40 10 H52\"/><text class=\"t\" x=\"28\" y=\"13\">0</text><path class=\"o\" d=\"M40 30 H52\"/><text class=\"t\" x=\"28\" y=\"33\">1</text><path class=\"o\" d=\"M40 50 H52\"/><text class=\"t\" x=\"28\" y=\"53\">2</text><path class=\"o\" d=\"M40 70 H52\"/><text class=\"t\" x=\"28\" y=\"73\">3</text><path class=\"o\" d=\"M40 90 H52\"/><text class=\"t\" x=\"28\" y=\"93\">4</text><path class=\"o\" d=\"M40 110 H52\"/><text class=\"t\" x=\"28\" y=\"113\">5</text><path class=\"o\" d=\"M40 130 H52\"/><text class=\"t\" x=\"28\" y=\"133\">6</text><path class=\"o\" d=\"M40 150 H52\"/><text class=\"t\" x=\"28\" y=\"153\">7</text><path class=\"o\" d=\"M40 170 H52\"/><text class=\"t\" x=\"28\" y=\"173\">8</text><path class=\"o\" d=\"M40 190 H52\"/><text class=\"t\" x=\"28\" y=\"193\">9</text><ellipse class=\"o\" cx=\"100\" cy=\"20\" rx=\"8\" ry=\"10\"/><path class=\"o\" d=\"M84 36L116 36L110 80L114 100L86 100L90 80Z\"/><path class=\"o\" d=\"M86 100L84 150L86 188M114 100L116 150L114 188M100 104V150\"/><path class=\"o\" d=\"M90 80L66 140H134L110 80Z\"/><path class=\"n\" d=\"M120 98H140V118H120ZM124 98Q130 88 136 98\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Người mẫu thời trang là công cụ để thiết kế, không phải để vẽ giống người thật.",
+    "Giữ nguyên dáng người, chỉ đổi trang phục lên trên để thử nhiều thiết kế."
+   ],
+   "mistakes": [
+    "Vẽ chân quá ngắn nên trang phục trông cộc.",
+    "Quên phụ kiện nên bộ trang phục thiếu điểm nhấn."
+   ],
+   "homework": "Dùng một khung người mẫu, đồ lại 3 lần để thiết kế 3 bộ trang phục: đi học, đi chơi, dự tiệc.",
+   "challenge": ""
+  },
+  {
+   "id": "b50",
+   "chapter": "c6",
+   "title": "Chữ trang trí cho tiêu đề",
+   "level": "Trung cấp",
+   "minutes": 20,
+   "goal": "Vẽ chữ nổi bật cho tiêu đề video hoặc tranh bằng chữ khối có viền và bóng.",
+   "steps": [
+    {
+     "t": "Vẽ khung xương của chữ bằng các nét thẳng, cho biết chữ rộng, cao thế nào.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M60 160L100 40L140 160M78 116H122\"/></svg>"
+    },
+    {
+     "t": "Vẽ viền dày bao quanh khung xương. Đây là hình chữ thực.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M60 160L100 40L140 160M78 116H122\"/><path class=\"n\" d=\"M52 164L100 32L148 164H120L112 140H88L80 164Z\"/></svg>"
+    },
+    {
+     "t": "Thêm độ dày: kéo các cạnh sang một hướng để chữ nổi như khối.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M60 160L100 40L140 160M78 116H122\"/><path class=\"o\" d=\"M52 164L100 32L148 164H120L112 140H88L80 164Z\"/><path class=\"n\" d=\"M100 32L110 22L158 154L148 164M120 164L130 154\"/></svg>"
+    },
+    {
+     "t": "Thêm nét sáng mảnh ở một cạnh để chữ bóng.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M60 160L100 40L140 160M78 116H122\"/><path class=\"o\" d=\"M52 164L100 32L148 164H120L112 140H88L80 164Z\"/><path class=\"o\" d=\"M100 32L110 22L158 154L148 164M120 164L130 154\"/><path class=\"n s1\" d=\"M96 60L74 130\"/></svg>"
+    },
+    {
+     "t": "Trang trí xung quanh bằng ngôi sao, chấm tròn, nhưng không che chữ.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M60 160L100 40L140 160M78 116H122\"/><path class=\"o\" d=\"M52 164L100 32L148 164H120L112 140H88L80 164Z\"/><path class=\"o\" d=\"M100 32L110 22L158 154L148 164M120 164L130 154\"/><path class=\"o s1\" d=\"M96 60L74 130\"/><path class=\"n\" d=\"M150.0 32.0L152.1 37.9L158.0 40.0L152.1 42.1L150.0 48.0L147.9 42.1L142.0 40.0L147.9 37.9Z\"/><circle class=\"n\" cx=\"48\" cy=\"52\" r=\"4\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Chữ trên tiêu đề phải đọc được từ xa. Hãy chọn ít chữ, nét dày.",
+    "Màu chữ nên tương phản mạnh với nền (ví dụ vàng trên xanh đậm)."
+   ],
+   "mistakes": [
+    "Viết chữ quá nhỏ và mảnh nên không đọc được.",
+    "Trang trí rối nên che mất chữ."
+   ],
+   "homework": "Thiết kế tiêu đề cho một video vẽ của bé bằng 3 kiểu chữ khác nhau.",
+   "challenge": ""
+  },
+  {
+   "id": "b51",
+   "chapter": "c6",
+   "title": "Bố cục ảnh bìa video",
+   "level": "Trung cấp",
+   "minutes": 20,
+   "goal": "Sắp xếp nhân vật, chữ và điểm nhấn trong khung ngang để ảnh bìa thu hút người xem.",
+   "steps": [
+    {
+     "t": "Vẽ khung hình chữ nhật ngang, tỷ lệ gần 16:9, vì ảnh bìa video là khung ngang.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M10 50H190V150H10Z\"/><text class=\"t\" x=\"12\" y=\"44\">khung ngang 16:9</text></svg>"
+    },
+    {
+     "t": "Đặt nhân vật ở khoảng một phần ba bên trái, mặt rõ và biểu cảm mạnh.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 50H190V150H10Z\"/><text class=\"t\" x=\"12\" y=\"44\">khung ngang 16:9</text><circle class=\"n\" cx=\"60\" cy=\"90\" r=\"20\"/><path class=\"n\" d=\"M38 150Q40 118 60 112Q80 118 82 150\"/></svg>"
+    },
+    {
+     "t": "Đặt chữ tiêu đề ở bên phải, 2 đến 3 dòng ngắn, nét dày.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 50H190V150H10Z\"/><text class=\"t\" x=\"12\" y=\"44\">khung ngang 16:9</text><circle class=\"o\" cx=\"60\" cy=\"90\" r=\"20\"/><path class=\"o\" d=\"M38 150Q40 118 60 112Q80 118 82 150\"/><path class=\"n s5\" d=\"M108 80H176M108 100H164M108 120H170\"/></svg>"
+    },
+    {
+     "t": "Thêm một điểm nhấn như ngôi sao hoặc mũi tên chỉ vào chi tiết quan trọng.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 50H190V150H10Z\"/><text class=\"t\" x=\"12\" y=\"44\">khung ngang 16:9</text><circle class=\"o\" cx=\"60\" cy=\"90\" r=\"20\"/><path class=\"o\" d=\"M38 150Q40 118 60 112Q80 118 82 150\"/><path class=\"o s5\" d=\"M108 80H176M108 100H164M108 120H170\"/><path class=\"n\" d=\"M94.0 57.0L96.4 62.8L102.6 63.2L97.8 67.2L99.3 73.3L94.0 70.0L88.7 73.3L90.2 67.2L85.4 63.2L91.6 62.8Z\"/></svg>"
+    },
+    {
+     "t": "Giữ mọi thứ quan trọng trong vùng an toàn, vì mép ảnh có thể bị cắt hoặc bị che.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 50H190V150H10Z\"/><text class=\"t\" x=\"12\" y=\"44\">khung ngang 16:9</text><circle class=\"o\" cx=\"60\" cy=\"90\" r=\"20\"/><path class=\"o\" d=\"M38 150Q40 118 60 112Q80 118 82 150\"/><path class=\"o s5\" d=\"M108 80H176M108 100H164M108 120H170\"/><path class=\"o\" d=\"M94.0 57.0L96.4 62.8L102.6 63.2L97.8 67.2L99.3 73.3L94.0 70.0L88.7 73.3L90.2 67.2L85.4 63.2L91.6 62.8Z\"/><path class=\"n\" d=\"M18 58H182V142H18Z\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"20\" y=\"162\">vùng an toàn: chữ và mặt nhân vật nằm bên trong</text></svg>"
+    }
+   ],
+   "tips": [
+    "Khuôn mặt biểu cảm thu hút nhất. Ngạc nhiên và vui rất hiệu quả.",
+    "Màu nền tương phản với nhân vật để nhân vật nổi bật."
+   ],
+   "mistakes": [
+    "Quá nhiều chữ nên nhỏ và khó đọc.",
+    "Đặt chữ sát mép nên bị cắt mất."
+   ],
+   "homework": "Thiết kế ảnh bìa cho video tiếp theo của bé, thử 2 bố cục khác nhau rồi chọn một.",
+   "challenge": ""
+  },
+  {
+   "id": "b52",
+   "chapter": "c0",
+   "title": "Vẽ cáo và chó bằng hình khối",
+   "level": "Cơ bản",
+   "minutes": 20,
+   "goal": "Vẽ động vật bốn chân bằng hình tròn, bầu dục và tam giác.",
+   "steps": [
+    {
+     "t": "Vẽ đầu là hình tròn và mõm là hình bầu dục nhỏ chồng ở phía dưới.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"n\" cx=\"100\" cy=\"70\" r=\"24\"/><ellipse class=\"n\" cx=\"100\" cy=\"86\" rx=\"12\" ry=\"8\"/></svg>"
+    },
+    {
+     "t": "Tai là hai tam giác. Tam giác nhọn cho cáo, tam giác cụp cho chó.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"70\" r=\"24\"/><ellipse class=\"o\" cx=\"100\" cy=\"86\" rx=\"12\" ry=\"8\"/><path class=\"n\" d=\"M80 54L74 28L94 46ZM120 54L126 28L106 46Z\"/></svg>"
+    },
+    {
+     "t": "Thân là một hình bầu dục lớn. Chân là các đoạn thẳng ngắn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"70\" r=\"24\"/><ellipse class=\"o\" cx=\"100\" cy=\"86\" rx=\"12\" ry=\"8\"/><path class=\"o\" d=\"M80 54L74 28L94 46ZM120 54L126 28L106 46Z\"/><ellipse class=\"n\" cx=\"95\" cy=\"140\" rx=\"38\" ry=\"28\"/><path class=\"n\" d=\"M72 164V186M84 168V186M108 168V186M120 164V186\"/></svg>"
+    },
+    {
+     "t": "Đuôi là một khối lớn hình giọt nước.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"70\" r=\"24\"/><ellipse class=\"o\" cx=\"100\" cy=\"86\" rx=\"12\" ry=\"8\"/><path class=\"o\" d=\"M80 54L74 28L94 46ZM120 54L126 28L106 46Z\"/><ellipse class=\"o\" cx=\"95\" cy=\"140\" rx=\"38\" ry=\"28\"/><path class=\"o\" d=\"M72 164V186M84 168V186M108 168V186M120 164V186\"/><path class=\"n\" d=\"M130 150Q180 140 175 100Q150 120 130 130Z\"/></svg>"
+    },
+    {
+     "t": "Thêm mắt và mũi, rồi viền lại bằng nét đậm.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"70\" r=\"24\"/><ellipse class=\"o\" cx=\"100\" cy=\"86\" rx=\"12\" ry=\"8\"/><path class=\"o\" d=\"M80 54L74 28L94 46ZM120 54L126 28L106 46Z\"/><ellipse class=\"o\" cx=\"95\" cy=\"140\" rx=\"38\" ry=\"28\"/><path class=\"o\" d=\"M72 164V186M84 168V186M108 168V186M120 164V186\"/><path class=\"o\" d=\"M130 150Q180 140 175 100Q150 120 130 130Z\"/><circle class=\"n\" cx=\"90\" cy=\"68\" r=\"3\"/><circle class=\"n\" cx=\"110\" cy=\"68\" r=\"3\"/><circle class=\"n\" cx=\"100\" cy=\"84\" r=\"3\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Đầu to thì dễ thương, đuôi to thì xinh. Hãy thử tỷ lệ khác nhau.",
+    "Muốn đổi cáo thành chó, chỉ cần đổi tai và đuôi."
+   ],
+   "mistakes": [
+    "Chân thẳng đứng nên con vật như bàn ghế.",
+    "Quên đuôi nên con vật trông cụt."
+   ],
+   "homework": "Vẽ 3 con vật từ cùng một khung hình khối: cáo, chó, mèo, chỉ đổi tai, mõm và đuôi.",
+   "challenge": ""
+  },
+  {
+   "id": "b53",
+   "chapter": "c0",
+   "title": "Vẽ hoa hồng từng lớp",
+   "level": "Cơ bản",
+   "minutes": 20,
+   "goal": "Vẽ hoa hồng bằng cách xếp các lớp cánh từ trong ra ngoài.",
+   "steps": [
+    {
+     "t": "Bắt đầu từ chồi hoa nhỏ ở giữa, giống như hình chữ S nằm nghiêng.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M100 100Q112 92 100 82Q88 92 100 100Z\"/></svg>"
+    },
+    {
+     "t": "Vẽ lớp cánh đầu tiên ôm lấy chồi, hình chữ U.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100 100Q112 92 100 82Q88 92 100 100Z\"/><path class=\"n\" d=\"M82 100Q82 74 100 74Q118 74 118 100\"/></svg>"
+    },
+    {
+     "t": "Vẽ lớp cánh thứ hai bao ngoài, rộng hơn một chút.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100 100Q112 92 100 82Q88 92 100 100Z\"/><path class=\"o\" d=\"M82 100Q82 74 100 74Q118 74 118 100\"/><path class=\"n\" d=\"M70 108Q66 64 100 62Q134 64 130 108\"/></svg>"
+    },
+    {
+     "t": "Lớp ngoài cùng lượn sóng và nhô ra ở mép như các cánh đang nở.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100 100Q112 92 100 82Q88 92 100 100Z\"/><path class=\"o\" d=\"M82 100Q82 74 100 74Q118 74 118 100\"/><path class=\"o\" d=\"M70 108Q66 64 100 62Q134 64 130 108\"/><path class=\"n\" d=\"M62 118Q54 78 78 56Q100 44 122 56Q146 78 138 118Q100 134 62 118Z\"/></svg>"
+    },
+    {
+     "t": "Vẽ cuống và lá. Lá có gân ở giữa.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M100 100Q112 92 100 82Q88 92 100 100Z\"/><path class=\"o\" d=\"M82 100Q82 74 100 74Q118 74 118 100\"/><path class=\"o\" d=\"M70 108Q66 64 100 62Q134 64 130 108\"/><path class=\"o\" d=\"M62 118Q54 78 78 56Q100 44 122 56Q146 78 138 118Q100 134 62 118Z\"/><path class=\"n\" d=\"M100 128V190\"/><path class=\"n\" d=\"M100 160Q130 140 140 160Q120 175 100 160Z\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Cánh trong nhỏ và khít, cánh ngoài to và lỏng. Hoa hồng nở dần từ trong ra ngoài.",
+    "Tô màu đậm ở trong, nhạt ở ngoài để hoa có chiều sâu."
+   ],
+   "mistakes": [
+    "Vẽ từng cánh rời nhau như hoa cúc.",
+    "Các lớp cánh có cùng kích thước nên hoa dẹt."
+   ],
+   "homework": "Vẽ một bó 3 bông hồng ở 3 giai đoạn: nụ, hé nở, nở rộ.",
+   "challenge": ""
+  },
+  {
+   "id": "b54",
+   "chapter": "c3",
+   "title": "Bóng trên khuôn mặt",
+   "level": "Trung cấp",
+   "minutes": 25,
+   "goal": "Tô bóng khuôn mặt đúng chỗ bằng một nguồn sáng: dưới cằm, dưới mũi, bên má.",
+   "steps": [
+    {
+     "t": "Vẽ khuôn mặt cơ bản với mắt, mũi.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"n\" cx=\"100\" cy=\"85\" r=\"50\"/><path class=\"n\" d=\"M52 98Q62 140 100 150Q138 140 148 98\"/><ellipse class=\"n\" cx=\"80\" cy=\"87\" rx=\"8\" ry=\"5\"/><ellipse class=\"n\" cx=\"120\" cy=\"87\" rx=\"8\" ry=\"5\"/><path class=\"n\" d=\"M96 112H104\"/></svg>"
+    },
+    {
+     "t": "Chọn nguồn sáng, ví dụ từ góc trên bên trái, và đánh dấu để nhớ.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"85\" r=\"50\"/><path class=\"o\" d=\"M52 98Q62 140 100 150Q138 140 148 98\"/><ellipse class=\"o\" cx=\"80\" cy=\"87\" rx=\"8\" ry=\"5\"/><ellipse class=\"o\" cx=\"120\" cy=\"87\" rx=\"8\" ry=\"5\"/><path class=\"o\" d=\"M96 112H104\"/><circle class=\"n\" cx=\"30\" cy=\"28\" r=\"9\"/><path class=\"n\" d=\"M42 38L62 58\" stroke-dasharray=\"3 3\"/></svg>"
+    },
+    {
+     "t": "Bóng đầu tiên nằm dưới cằm, trên cổ, vì cằm che ánh sáng.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"85\" r=\"50\"/><path class=\"o\" d=\"M52 98Q62 140 100 150Q138 140 148 98\"/><ellipse class=\"o\" cx=\"80\" cy=\"87\" rx=\"8\" ry=\"5\"/><ellipse class=\"o\" cx=\"120\" cy=\"87\" rx=\"8\" ry=\"5\"/><path class=\"o\" d=\"M96 112H104\"/><circle class=\"o\" cx=\"30\" cy=\"28\" r=\"9\"/><path class=\"o\" d=\"M42 38L62 58\" stroke-dasharray=\"3 3\"/><path class=\"n\" d=\"M70 150Q100 168 130 150Q100 160 70 150Z\"/></svg>"
+    },
+    {
+     "t": "Bên má phía xa nguồn sáng: gạch bóng thưa.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"85\" r=\"50\"/><path class=\"o\" d=\"M52 98Q62 140 100 150Q138 140 148 98\"/><ellipse class=\"o\" cx=\"80\" cy=\"87\" rx=\"8\" ry=\"5\"/><ellipse class=\"o\" cx=\"120\" cy=\"87\" rx=\"8\" ry=\"5\"/><path class=\"o\" d=\"M96 112H104\"/><circle class=\"o\" cx=\"30\" cy=\"28\" r=\"9\"/><path class=\"o\" d=\"M42 38L62 58\" stroke-dasharray=\"3 3\"/><path class=\"o\" d=\"M70 150Q100 168 130 150Q100 160 70 150Z\"/><path class=\"n\" d=\"M128 80L120 100M134 90L124 110M138 100L128 120M130 120L118 134\"/></svg>"
+    },
+    {
+     "t": "Bóng dưới mũi nằm ở phía xa nguồn sáng, nhỏ và gọn.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"o\" cx=\"100\" cy=\"85\" r=\"50\"/><path class=\"o\" d=\"M52 98Q62 140 100 150Q138 140 148 98\"/><ellipse class=\"o\" cx=\"80\" cy=\"87\" rx=\"8\" ry=\"5\"/><ellipse class=\"o\" cx=\"120\" cy=\"87\" rx=\"8\" ry=\"5\"/><path class=\"o\" d=\"M96 112H104\"/><circle class=\"o\" cx=\"30\" cy=\"28\" r=\"9\"/><path class=\"o\" d=\"M42 38L62 58\" stroke-dasharray=\"3 3\"/><path class=\"o\" d=\"M70 150Q100 168 130 150Q100 160 70 150Z\"/><path class=\"o\" d=\"M128 80L120 100M134 90L124 110M138 100L128 120M130 120L118 134\"/><path class=\"n\" d=\"M104 100L112 118\"/></svg>"
+    }
+   ],
+   "tips": [
+    "Mặt trước ít bóng, mặt bên nhiều bóng. Đừng gạch cả mặt.",
+    "Bóng dưới cằm giúp đầu tách khỏi cổ."
+   ],
+   "mistakes": [
+    "Gạch bóng cả hai bên mặt như nhau.",
+    "Bóng quá đậm nên mặt như bị bẩn."
+   ],
+   "homework": "Vẽ cùng một mặt với 3 hướng sáng: từ trái, từ phải, từ phía trên. So sánh cảm xúc.",
+   "challenge": ""
+  },
+  {
+   "id": "b55",
+   "chapter": "c0",
+   "title": "Khởi động ba mươi giây",
+   "level": "Trung cấp",
+   "minutes": 15,
+   "goal": "Vẽ nhanh dáng người trong 30 giây để tay thả lỏng và bắt dáng nhanh.",
+   "steps": [
+    {
+     "t": "Đặt đồng hồ 30 giây. Vẽ một đường cong cho dáng đầu tiên và một vòng tròn cho đầu.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M40 40C60 70 30 110 50 170\"/><circle class=\"n\" cx=\"40\" cy=\"30\" r=\"8\"/></svg>"
+    },
+    {
+     "t": "Dáng thứ hai: đổi hướng đường cong, lần này cong về phía ngược lại.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 40C60 70 30 110 50 170\"/><circle class=\"o\" cx=\"40\" cy=\"30\" r=\"8\"/><path class=\"n\" d=\"M100 40C120 60 90 110 110 170\"/><circle class=\"n\" cx=\"100\" cy=\"30\" r=\"8\"/></svg>"
+    },
+    {
+     "t": "Dáng thứ ba: thử một dáng bất ngờ, nghiêng hoặc cúi.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 40C60 70 30 110 50 170\"/><circle class=\"o\" cx=\"40\" cy=\"30\" r=\"8\"/><path class=\"o\" d=\"M100 40C120 60 90 110 110 170\"/><circle class=\"o\" cx=\"100\" cy=\"30\" r=\"8\"/><path class=\"n\" d=\"M160 40C140 70 170 110 150 170\"/><circle class=\"n\" cx=\"160\" cy=\"30\" r=\"8\"/></svg>"
+    },
+    {
+     "t": "Nếu còn thời gian, thêm hai hình bầu dục cho ngực và hông lên đường cong.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 40C60 70 30 110 50 170\"/><circle class=\"o\" cx=\"40\" cy=\"30\" r=\"8\"/><path class=\"o\" d=\"M100 40C120 60 90 110 110 170\"/><circle class=\"o\" cx=\"100\" cy=\"30\" r=\"8\"/><path class=\"o\" d=\"M160 40C140 70 170 110 150 170\"/><circle class=\"o\" cx=\"160\" cy=\"30\" r=\"8\"/><ellipse class=\"n\" cx=\"108\" cy=\"78\" rx=\"12\" ry=\"8\"/><ellipse class=\"n\" cx=\"104\" cy=\"118\" rx=\"10\" ry=\"6\"/></svg>"
+    },
+    {
+     "t": "Hết giờ là dừng, sang dáng khác. Không tẩy, không sửa.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M40 40C60 70 30 110 50 170\"/><circle class=\"o\" cx=\"40\" cy=\"30\" r=\"8\"/><path class=\"o\" d=\"M100 40C120 60 90 110 110 170\"/><circle class=\"o\" cx=\"100\" cy=\"30\" r=\"8\"/><path class=\"o\" d=\"M160 40C140 70 170 110 150 170\"/><circle class=\"o\" cx=\"160\" cy=\"30\" r=\"8\"/><ellipse class=\"o\" cx=\"108\" cy=\"78\" rx=\"12\" ry=\"8\"/><ellipse class=\"o\" cx=\"104\" cy=\"118\" rx=\"10\" ry=\"6\"/><text class=\"t\" x=\"50\" y=\"190\">30 giây mỗi dáng, không tẩy</text></svg>"
+    }
+   ],
+   "tips": [
+    "Mục tiêu là rèn tay và mắt, không phải làm tranh đẹp.",
+    "Có thể vẽ theo ảnh người đang chạy, nhảy, đứng, hoặc theo bạn bè."
+   ],
+   "mistakes": [
+    "Dành quá nhiều thời gian cho một dáng.",
+    "Tẩy xóa làm mất nhịp."
+   ],
+   "homework": "Mỗi ngày vẽ 10 dáng trong 5 phút trước khi vẽ bài chính, làm trong một tuần.",
+   "challenge": "Vẽ dáng chỉ bằng một nét liền duy nhất trong 30 giây."
+  },
+  {
+   "id": "b56",
+   "chapter": "c3",
+   "title": "Hai nhân vật tương tác",
+   "level": "Nâng cao",
+   "minutes": 30,
+   "goal": "Đặt hai nhân vật cạnh nhau sao cho có chiều sâu, ánh nhìn và hành động liên kết.",
+   "steps": [
+    {
+     "t": "Vẽ mặt đất và hai nhân vật bằng hình khối. Cho họ chiều cao khác nhau và đặt chồng nhẹ lên nhau.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"n\" d=\"M10 182H190\"/><circle class=\"n\" cx=\"64\" cy=\"80\" r=\"18\"/><path class=\"n\" d=\"M36 182L64 100L92 182Z\"/><circle class=\"n\" cx=\"108\" cy=\"66\" r=\"15\"/><path class=\"n\" d=\"M78 146L102 96L122 182H93\"/></svg>"
+    },
+    {
+     "t": "Nối ánh nhìn của hai nhân vật bằng một đường mờ. Hai người nhìn vào nhau hoặc cùng nhìn một vật.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 182H190\"/><circle class=\"o\" cx=\"64\" cy=\"80\" r=\"18\"/><path class=\"o\" d=\"M36 182L64 100L92 182Z\"/><circle class=\"o\" cx=\"108\" cy=\"66\" r=\"15\"/><path class=\"o\" d=\"M78 146L102 96L122 182H93\"/><path class=\"n\" d=\"M82 76L93 70\" stroke-dasharray=\"3 2\"/><text class=\"t\" x=\"70\" y=\"52\">ánh nhìn</text></svg>"
+    },
+    {
+     "t": "Che khuất: nhân vật phía trước che một phần nhân vật phía sau. Vẽ phần bị che bằng nét đứt rồi bỏ đi khi viền.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 182H190\"/><circle class=\"o\" cx=\"64\" cy=\"80\" r=\"18\"/><path class=\"o\" d=\"M36 182L64 100L92 182Z\"/><circle class=\"o\" cx=\"108\" cy=\"66\" r=\"15\"/><path class=\"o\" d=\"M78 146L102 96L122 182H93\"/><path class=\"o\" d=\"M82 76L93 70\" stroke-dasharray=\"3 2\"/><text class=\"t\" x=\"70\" y=\"52\">ánh nhìn</text><path class=\"n\" d=\"M78 146L68 182\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"126\" y=\"150\">phần bị che</text></svg>"
+    },
+    {
+     "t": "Thêm một cử chỉ nối hai người: một tay chạm vai, đưa đồ vật, hoặc chỉ tay.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 182H190\"/><circle class=\"o\" cx=\"64\" cy=\"80\" r=\"18\"/><path class=\"o\" d=\"M36 182L64 100L92 182Z\"/><circle class=\"o\" cx=\"108\" cy=\"66\" r=\"15\"/><path class=\"o\" d=\"M78 146L102 96L122 182H93\"/><path class=\"o\" d=\"M82 76L93 70\" stroke-dasharray=\"3 2\"/><text class=\"t\" x=\"70\" y=\"52\">ánh nhìn</text><path class=\"o\" d=\"M78 146L68 182\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"126\" y=\"150\">phần bị che</text><path class=\"n\" d=\"M78 114Q92 122 102 112\"/><path class=\"n\" d=\"M110 82L104 110\"/></svg>"
+    },
+    {
+     "t": "Kiểm tra lại: có người nào bị cắt, bị lệch, hoặc bị che mất biểu cảm không.",
+     "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"o\" d=\"M10 182H190\"/><circle class=\"o\" cx=\"64\" cy=\"80\" r=\"18\"/><path class=\"o\" d=\"M36 182L64 100L92 182Z\"/><circle class=\"o\" cx=\"108\" cy=\"66\" r=\"15\"/><path class=\"o\" d=\"M78 146L102 96L122 182H93\"/><path class=\"o\" d=\"M82 76L93 70\" stroke-dasharray=\"3 2\"/><text class=\"t\" x=\"70\" y=\"52\">ánh nhìn</text><path class=\"o\" d=\"M78 146L68 182\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"126\" y=\"150\">phần bị che</text><path class=\"o\" d=\"M78 114Q92 122 102 112\"/><path class=\"o\" d=\"M110 82L104 110\"/><text class=\"t\" x=\"20\" y=\"198\">người trước thấp và to, người sau cao và nhỏ hơn</text></svg>"
+    }
+   ],
+   "tips": [
+    "Hai nhân vật nên khác nhau về dáng, chiều cao, và biểu cảm.",
+    "Che khuất là cách đơn giản nhất để tạo chiều sâu."
+   ],
+   "mistakes": [
+    "Hai nhân vật quay đầu như soi gương nên cứng nhắc.",
+    "Hai người đứng thành hàng ngang cách đều nên không có chiều sâu."
+   ],
+   "homework": "Vẽ hai nhân vật gốc của bé đang làm một việc cùng nhau, ví dụ cùng đọc sách hoặc chơi game.",
+   "challenge": ""
+  }
+ ],
+ "prompts": {
+  "nhanvat": [
+   "chú bướm khổng lồ",
+   "cô bé thợ may phép thuật",
+   "chàng trai lái tàu vũ trụ"
+  ],
+  "camxuc": [
+   "tự hào",
+   "lo lắng"
+  ],
+  "mau": [
+   "cam đào và xanh ngọc"
+  ],
+  "goc": [
+   "nhìn từ trên xuống"
+  ]
+ }
+}
